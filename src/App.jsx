@@ -11,7 +11,7 @@ import { NavLink, Route, Routes } from "react-router-dom";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Profile from "./pages/profile";
-import Services from "./pages/Services";
+import Services from "./pages/services";
 
 function App() {
 
